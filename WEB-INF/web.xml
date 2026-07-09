@@ -1,0 +1,103 @@
+<web-app>
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.cts.servlets.LoginServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/pages/login</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>com.cts.servlets.RegisterServlet</servlet-class>
+    </servlet>
+
+    <servlet>
+        <servlet-name>UserDetailsServlet</servlet-name>
+        <servlet-class>com.cts.servlets.UserDetailsServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/pages/register</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/pages/admin/register</url-pattern>
+    </servlet-mapping>
+
+    <servlet-mapping>
+        <servlet-name>UserDetailsServlet</servlet-name>
+        <url-pattern>/pages/admin/users</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AddressServlet</servlet-name>
+        <servlet-class>com.cts.servlets.AddressServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AddressServlet</servlet-name>
+        <url-pattern>/pages/home/address</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>NotificationServlet</servlet-name>
+        <servlet-class>com.cts.servlets.NotificationServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>NotificationServlet</servlet-name>
+        <url-pattern>/pages/home/notifications</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AgentCompanyServlet</servlet-name>
+        <servlet-class>com.cts.servlets.AgentCompanyServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AgentCompanyServlet</servlet-name>
+        <url-pattern>/pages/admin/agent-company</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AgentServlet</servlet-name>
+        <servlet-class>com.cts.servlets.AgentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AgentCompanyServlet</servlet-name>
+        <url-pattern>/pages/admin/agents</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>ShipmentServlet</servlet-name>
+        <servlet-class>com.cts.servlets.ShipmentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ShipmentServlet</servlet-name>
+        <url-pattern>/pages/shipment</url-pattern>
+    </servlet-mapping>
+
+    <servlet>
+        <servlet-name>AgentServlet</servlet-name>
+        <servlet-class>com.cts.servlets.AgentServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>AgentServlet</servlet-name>
+        <url-pattern>/pages/admin/add-agent</url-pattern>
+    </servlet-mapping>
+
+    <!-- <error-page>
+        <location>/error.jsp</location>
+    </error-page> -->
+</web-app>
